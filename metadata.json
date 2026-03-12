@@ -1,0 +1,5 @@
+{
+  "name": "Olymp Trade Signal Bot",
+  "description": "Live market data analysis with MACD, RSI, and Stochastic Oscillator for trading signals.",
+  "requestFramePermissions": []
+}

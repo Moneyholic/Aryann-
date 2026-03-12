@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-app-bg: #060A18;
+  --color-card-bg: #0A1128;
+  --color-card-border: #1E293B;
+  --color-accent-blue: #3B82F6;
+  --color-accent-orange: #F97316;
+  --color-accent-green: #10B981;
+  --color-accent-red: #EF4444;
+}
+
+body {
+  background-color: var(--color-app-bg);
+  color: #E2E8F0;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes spin-reverse-slow {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+.animate-spin-reverse-slow {
+  animation: spin-reverse-slow 12s linear infinite;
+}
+
+
