@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Jarvis Protocol Bridge",
+  "version": "1.0",
+  "description": "Connects Olymp Trade to the Jarvis Web App",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["*://*.olymptrade.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.olymptrade.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
